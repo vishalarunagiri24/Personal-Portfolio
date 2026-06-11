@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx --yes create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --no-turbopack --yes)",
+      "Bash(npx --yes create-next-app@latest portfolio-tmp --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --no-turbopack --yes)",
+      "PowerShell(Get-ChildItem -Force \"D:\\\\Portfolio\\\\portfolio-tmp\" | ForEach-Object { Move-Item $_.FullName \"D:\\\\Portfolio\\\\\" }; Remove-Item \"D:\\\\Portfolio\\\\portfolio-tmp\" -Force; Get-ChildItem -Force \"D:\\\\Portfolio\" | Select-Object Name)",
+      "Bash(curl -s http://localhost:3199 -o /tmp/page.html -w \"HTTP %{http_code}, %{size_download} bytes\\\\n\")",
+      "Read(//tmp/**)",
+      "PowerShell(Remove-Item \"D:\\\\Portfolio\\\\portfolio-tmp\" -Recurse -Force -Confirm:$false)",
+      "Bash(cmd //c \"dir /b D:\\\\\\\\Portfolio\\\\\\\\portfolio-tmp\")",
+      "Bash(npm install *)",
+      "Bash(netstat -ano)",
+      "Bash(python -)",
+      "Bash(curl -s http://localhost:3199 -o /tmp/page3.html -w \"HTTP %{http_code}\\\\n\")",
+      "Bash(curl -s -o /dev/null -w \"avatar: HTTP %{http_code}\\\\n\" \"http://localhost:3199/_next/image?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F193346097%3Fv%3D4&w=256&q=75\")",
+      "WebFetch(domain:himanshu.blog)",
+      "Bash(curl -sL -A \"Mozilla/5.0 \\(Windows NT 10.0; Win64; x64\\) AppleWebKit/537.36 \\(KHTML, like Gecko\\) Chrome/126.0 Safari/537.36\" https://himanshu.blog/ -o /tmp/him.html -w \"HTTP %{http_code}, %{size_download} bytes\\\\n\")",
+      "Bash(curl -sL -A \"Mozilla/5.0 \\(Windows NT 10.0; Win64; x64\\) AppleWebKit/537.36 Chrome/126.0 Safari/537.36\" https://himanshu.blog/ -o him.html)",
+      "Bash(curl -sL -A \"Mozilla/5.0 \\(Windows NT 10.0; Win64; x64\\) Chrome/126.0\" https://himanshu.blog/styles.css -o him.css -w \"%{http_code} %{size_download}b\\\\n\")",
+      "Bash(curl -s -H \"Content-Type: application/json\" -H \"User-Agent: Mozilla/5.0\" -H \"Referer: https://leetcode.com\" -d '{\"query\":\"query { matchedUser\\(username: \\\\\"vishalarunagiri\\\\\"\\) { submitStats { acSubmissionNum { difficulty count } } profile { ranking } } }\"}' https://leetcode.com/graphql)",
+      "Bash(curl -s \"https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg\")",
+      "Bash(curl -s \"https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" \"https://cdn.simpleicons.org/nextdotjs/white\")"
+    ]
+  }
+}
